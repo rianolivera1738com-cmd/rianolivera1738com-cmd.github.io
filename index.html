@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rian Oliveira — Portfólio | ADS, Back-end, Redes &amp; Segurança</title>
+  <meta
+    name="description"
+    content="Portfólio de Rian Oliveira Dos Santos, estudante de Análise e Desenvolvimento de Sistemas na UniBH em Belo Horizonte. Projetos em Java, C#, Rust, Bash, Linux, redes e cibersegurança."
+  />
+  <meta property="og:title" content="Rian Oliveira — Portfólio de TI" />
+  <meta
+    property="og:description"
+    content="Projetos em Java, ASP.NET Core, Rust (Argon2id), diagnóstico de redes Linux e Cisco Packet Tracer."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rianolivera1738com-cmd.github.io/" />
+  <meta property="og:image" content="https://rianolivera1738com-cmd.github.io/assets/avatar.png" />
+  <link rel="icon" type="image/png" href="assets/avatar.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--cyan" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--violet" aria-hidden="true"></div>
+
+  <!-- Navegação -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Início - Rian Oliveira">
+        <span class="brand-bracket">&lt;</span>rian<span class="brand-dot">.dev</span><span class="brand-bracket"> /&gt;</span>
+      </a>
+
+      <nav class="nav" id="nav-menu" aria-label="Navegação principal">
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#tecnologias" class="nav-link">Tecnologias</a>
+        <a href="#formacao" class="nav-link">Formação</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Alternar tema claro/escuro"
+          title="Alternar tema"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Disponível para estágio em TI · Belo Horizonte, MG
+          </div>
+
+          <h1 class="hero-title">
+            Olá, eu sou o<br />
+            <span class="gradient-text">Rian Oliveira</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Estudante de <strong>Análise e Desenvolvimento de Sistemas (UniBH)</strong> construindo projetos em
+            <strong>back-end</strong>, <strong>redes</strong> e <strong>segurança da informação</strong>
+            com Java, C#, Rust, Linux e Bash.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projetos" class="btn btn-primary">
+              Ver projetos
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contato" class="btn btn-secondary">Entrar em contato</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/rianolivera1738com-cmd" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub de Rian Oliveira">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/rian-oliveira-a45b132b5/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn de Rian Oliveira">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <a href="mailto:rianolivera1738.com@gmail.com" class="social-pill" aria-label="Enviar e-mail para Rian Oliveira">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-10 7L2 7"></path>
+              </svg>
+              E-mail
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="avatar-frame">
+            <img
+              src="assets/avatar.png"
+              alt="Avatar em pixel art de Rian Oliveira"
+              class="hero-avatar"
+              width="320"
+              height="320"
+            />
+          </div>
+
+          <div class="terminal-card" aria-label="Resumo rápido em formato de terminal">
+            <div class="terminal-bar">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+              <span class="terminal-title">rian@unibh:~</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="prompt">$</span> whoami</p>
+              <p class="terminal-out">rian_oliveira · ADS · BH/MG</p>
+              <p><span class="prompt">$</span> cat interesses.txt</p>
+              <p class="terminal-out">back-end · suporte · cibersegurança</p>
+              <p><span class="prompt">$</span> <span id="typed-cmd">git status</span><span class="cursor" aria-hidden="true">▋</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">01 · Sobre mim</span>
+          <h2 class="section-title">Aprendendo, praticando e construindo projetos reais</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> na
+              <strong>UniBH</strong>, em Belo Horizonte. Meu foco é transformar teoria em prática
+              com projetos pequenos, bem documentados e que resolvem problemas concretos — de APIs
+              autenticadas com criptografia moderna até diagnósticos de rede no Linux e simulações
+              no Cisco Packet Tracer.
+            </p>
+            <p>
+              Busco minha primeira oportunidade de <strong>estágio em TI</strong>, onde possa
+              contribuir com disposição para aprender, boa base lógica e cuidado com documentação,
+              testes e segurança.
+            </p>
+
+            <div class="stats-row">
+              <div class="stat-card">
+                <span class="stat-value">12</span>
+                <span class="stat-label">repositórios públicos no GitHub</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">5</span>
+                <span class="stat-label">projetos técnicos em destaque</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">BH/MG</span>
+                <span class="stat-label">disponível para estágio</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-banner reveal">
+            <div class="banner-frame">
+              <img
+                src="assets/terminal-pixel.gif"
+                alt="Animação em pixel art: HELLO, WORLD! — Rian Oliveira"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="pillars-grid">
+              <article class="pillar-card">
+                <h3>Back-end &amp; APIs</h3>
+                <p>APIs REST com C# / ASP.NET Core, Java, SQLite e autenticação via JWT e Bearer tokens.</p>
+              </article>
+              <article class="pillar-card">
+                <h3>Redes &amp; Suporte</h3>
+                <p>Diagnóstico IPv4, gateway, ping e DNS no Linux com Bash, além de topologias no Packet Tracer.</p>
+              </article>
+              <article class="pillar-card">
+                <h3>Segurança</h3>
+                <p>Hashes Argon2id em Rust, criptografia AES-256-GCM, TLS 1.2/1.3 e análise de URLs suspeitas.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos em destaque -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <span class="section-eyebrow">02 · Projetos</span>
+            <h2 class="section-title">Projetos em destaque</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filtrar projetos por área">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+            <button type="button" class="filter-btn" data-filter="seguranca" role="tab" aria-selected="false">Segurança</button>
+            <button type="button" class="filter-btn" data-filter="backend" role="tab" aria-selected="false">Back-end</button>
+            <button type="button" class="filter-btn" data-filter="redes" role="tab" aria-selected="false">Redes</button>
+            <button type="button" class="filter-btn" data-filter="java" role="tab" aria-selected="false">Java</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Projeto 1: API de Segurança C# + Rust -->
+          <article class="project-card project-card--featured reveal" data-tags="backend seguranca">
+            <div class="project-header">
+              <span class="project-badge project-badge--cyan">Destaque · Back-end &amp; Segurança</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">API de Segurança — C# + Rust</h3>
+            <p class="project-desc">
+              API de cadastro e login em ASP.NET Core (.NET 10) com SQLite, JWT de 15 minutos e
+              biblioteca nativa em Rust integrada via P/Invoke para gerar e verificar hashes
+              Argon2id com salt aleatório.
+            </p>
+            <ul class="project-highlights">
+              <li>Rate limiting (10 req/min por IP) e limite de concorrência e payload</li>
+              <li>Hash fictício para mitigar enumeração temporal no login</li>
+              <li>Suporte a implantação com Docker e proxy HTTPS (Caddy)</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag">C# / .NET 10</span>
+              <span class="tag">Rust</span>
+              <span class="tag">Argon2id</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">JWT</span>
+              <span class="tag">Docker</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary js-open-modal" data-project="api-seguranca">
+                Ver detalhes
+              </button>
+              <a href="https://github.com/rianolivera1738com-cmd/api-de-seguranca" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+                Código no GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Projeto 2: API HTTPS Java -->
+          <article class="project-card reveal" data-tags="backend seguranca java">
+            <div class="project-header">
+              <span class="project-badge project-badge--violet">Java 21 · Zero dependências</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">API HTTPS — URLs &amp; AES-256-GCM</h3>
+            <p class="project-desc">
+              API HTTPS construída apenas com APIs nativas do JDK 21 para análise heurística de
+              URLs suspeitas e criptografia autenticada AES-256-GCM com nonce aleatório por chamada.
+            </p>
+            <ul class="project-highlights">
+              <li>Suporte a TLS 1.2 / 1.3 com keystore PKCS12</li>
+              <li>Autenticação Bearer Token e limite de tamanho nas requisições</li>
+              <li>Endpoints <code>/analyze</code>, <code>/encrypt</code> e <code>/decrypt</code></li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag">Java 21</span>
+              <span class="tag">TLS 1.2/1.3</span>
+              <span class="tag">AES-256-GCM</span>
+              <span class="tag">HTTPS</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary js-open-modal" data-project="api-https">
+                Ver detalhes
+              </button>
+              <a href="https://github.com/rianolivera1738com-cmd/api-https-analise-urls-e-criptografia-aes" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+                Código no GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Projeto 3: Diagnóstico de Rede em Bash -->
+          <article class="project-card reveal" data-tags="redes">
+            <div class="project-header">
+              <span class="project-badge project-badge--green">Linux · Suporte Técnico</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Diagnóstico de Rede no Linux</h3>
+            <p class="project-desc">
+              Script em Bash que identifica IPv4 e gateway padrão, testa conectividade ICMP até o
+              roteador e verifica resolução DNS com mensagens educativas em português.
+            </p>
+            <ul class="project-highlights">
+              <li>Fallback automático entre <code>dig</code>, <code>nslookup</code> e <code>getent</code></li>
+              <li>Etapas independentes e sem necessidade de <code>sudo</code></li>
+              <li>Explica limites comuns como bloqueio de ICMP por firewall</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag">Bash</span>
+              <span class="tag">Linux</span>
+              <span class="tag">IPv4</span>
+              <span class="tag">DNS</span>
+              <span class="tag">ICMP</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary js-open-modal" data-project="diagnostico-rede">
+                Ver detalhes
+              </button>
+              <a href="https://github.com/rianolivera1738com-cmd/diagnostico-rede-bash" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+                Código no GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Projeto 4: Packet Tracer -->
+          <article class="project-card project-card--with-media reveal" data-tags="redes">
+            <div class="project-media">
+              <img
+                src="assets/topologia.png"
+                alt="Topologia da rede de escritório no Cisco Packet Tracer com roteador Cisco 2911 e dois switches 2960"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-header">
+              <span class="project-badge project-badge--cyan">Redes · Cisco Packet Tracer</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Rede de Escritório — Chamado TI #014</h3>
+            <p class="project-desc">
+              Simulação de rede para dois setores (Financeiro e Administrativo) com roteador Cisco
+              2911 e switches 2960, incluindo diagnóstico de incidente com gateway removido.
+            </p>
+            <ul class="project-highlights">
+              <li>Sub-redes <code>192.168.10.0/24</code> e <code>192.168.20.0/24</code></li>
+              <li>Documentação de endereçamento, testes e causa raiz</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag">Packet Tracer</span>
+              <span class="tag">Cisco 2911</span>
+              <span class="tag">Roteamento</span>
+              <span class="tag">Troubleshooting</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary js-open-modal" data-project="packet-tracer">
+                Ver detalhes
+              </button>
+              <a href="https://github.com/rianolivera1738com-cmd/rede-escritorio-packet-tracer" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+                Código no GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Projeto 5: Avaliador de Senhas Java -->
+          <article class="project-card reveal" data-tags="java seguranca">
+            <div class="project-header">
+              <span class="project-badge project-badge--violet">Java · Projeto Acadêmico</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Avaliador de Senhas em Java</h3>
+            <p class="project-desc">
+              Aplicação CLI em Java que lê uma senha fictícia no terminal e lista de forma clara e
+              didática quais critérios de segurança ainda precisam ser atendidos.
+            </p>
+            <ul class="project-highlights">
+              <li>Valida comprimento mínimo, número, maiúscula e ausência de espaços</li>
+              <li>Código modular com métodos puros e leitura via <code>Scanner</code></li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">CLI</span>
+              <span class="tag">Lógica</span>
+              <span class="tag">Segurança</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary js-open-modal" data-project="avaliador-senha">
+                Ver detalhes
+              </button>
+              <a href="https://github.com/rianolivera1738com-cmd/AvaliadorDeSenha-Java" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+                Código no GitHub ↗
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Outros repositórios -->
+        <div class="more-repos reveal">
+          <div class="more-repos-header">
+            <h3>Outros repositórios acadêmicos no GitHub</h3>
+            <a href="https://github.com/rianolivera1738com-cmd?tab=repositories" target="_blank" rel="noopener noreferrer" class="text-link">
+              Ver todos os 12 repositórios ↗
+            </a>
+          </div>
+          <div class="mini-repos-grid">
+            <a href="https://github.com/rianolivera1738com-cmd/projeto-folha-de-pagamento" target="_blank" rel="noopener noreferrer" class="mini-repo">
+              <span class="mini-repo-name">projeto-folha-de-pagamento</span>
+              <span class="mini-repo-lang"><i class="lang-dot lang-dot--java"></i>Java</span>
+            </a>
+            <a href="https://github.com/rianolivera1738com-cmd/TrabalhoFuncionarios" target="_blank" rel="noopener noreferrer" class="mini-repo">
+              <span class="mini-repo-name">TrabalhoFuncionarios</span>
+              <span class="mini-repo-lang"><i class="lang-dot lang-dot--java"></i>Java</span>
+            </a>
+            <a href="https://github.com/rianolivera1738com-cmd/Trabalho-Algoritimo" target="_blank" rel="noopener noreferrer" class="mini-repo">
+              <span class="mini-repo-name">Trabalho-Algoritimo</span>
+              <span class="mini-repo-lang"><i class="lang-dot lang-dot--java"></i>Java</span>
+            </a>
+            <a href="https://github.com/rianolivera1738com-cmd/Avaliador-didaticos" target="_blank" rel="noopener noreferrer" class="mini-repo">
+              <span class="mini-repo-name">Avaliador-didaticos</span>
+              <span class="mini-repo-lang"><i class="lang-dot lang-dot--java"></i>Java</span>
+            </a>
+            <a href="https://github.com/rianolivera1738com-cmd/estrutura-do-projeto-de-cadastro-de-nomes" target="_blank" rel="noopener noreferrer" class="mini-repo">
+              <span class="mini-repo-name">cadastro-de-nomes</span>
+              <span class="mini-repo-lang"><i class="lang-dot lang-dot--java"></i>Java</span>
+            </a>
+            <a href="https://github.com/rianolivera1738com-cmd/condi--o-estrutura" target="_blank" rel="noopener noreferrer" class="mini-repo">
+              <span class="mini-repo-name">condição-estrutura</span>
+              <span class="mini-repo-lang"><i class="lang-dot lang-dot--java"></i>Java</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tecnologias -->
+    <section class="section" id="tecnologias">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">03 · Stack</span>
+          <h2 class="section-title">Tecnologias e ferramentas em estudo</h2>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <h3>Linguagens</h3>
+            <div class="chip-grid">
+              <span class="chip">Java (JDK 21)</span>
+              <span class="chip">C#</span>
+              <span class="chip">Rust</span>
+              <span class="chip">Bash / Shell</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Back-end &amp; Dados</h3>
+            <div class="chip-grid">
+              <span class="chip">ASP.NET Core (.NET 10)</span>
+              <span class="chip">APIs REST</span>
+              <span class="chip">SQLite</span>
+              <span class="chip">JWT</span>
+              <span class="chip">Docker</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Redes &amp; Sistemas</h3>
+            <div class="chip-grid">
+              <span class="chip">Linux</span>
+              <span class="chip">Cisco Packet Tracer</span>
+              <span class="chip">IPv4 &amp; Sub-redes</span>
+              <span class="chip">DNS</span>
+              <span class="chip">ICMP / Ping</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Segurança &amp; Workflow</h3>
+            <div class="chip-grid">
+              <span class="chip">Argon2id</span>
+              <span class="chip">AES-256-GCM</span>
+              <span class="chip">TLS 1.2 / 1.3</span>
+              <span class="chip">Git &amp; GitHub</span>
+              <span class="chip">Documentação técnica</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formação -->
+    <section class="section" id="formacao">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">04 · Formação</span>
+          <h2 class="section-title">Trajetória acadêmica e objetivo</h2>
+        </div>
+
+        <div class="education-grid reveal">
+          <article class="edu-card">
+            <span class="edu-tag">Graduação · Em andamento</span>
+            <h3>Análise e Desenvolvimento de Sistemas (ADS)</h3>
+            <p class="edu-place">UniBH — Centro Universitário de Belo Horizonte</p>
+            <p class="edu-desc">
+              Base sólida em algoritmos, programação orientada a objetos em Java, estruturas de
+              dados, redes de computadores e desenvolvimento de sistemas.
+            </p>
+          </article>
+
+          <article class="edu-card edu-card--highlight">
+            <span class="edu-tag">Objetivo atual</span>
+            <h3>Estágio em Tecnologia da Informação</h3>
+            <p class="edu-place">Belo Horizonte, MG · Presencial, híbrido ou remoto</p>
+            <p class="edu-desc">
+              Busco atuar em áreas de <strong>back-end</strong>, <strong>suporte técnico</strong>
+              ou <strong>cibersegurança</strong>, contribuindo em equipe enquanto evoluo
+              tecnicamente com projetos reais.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section section--contact" id="contato">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="section-eyebrow">05 · Contato</span>
+          <h2 class="section-title">Vamos conversar sobre uma oportunidade?</h2>
+          <p class="contact-desc">
+            Estou aberto a vagas de estágio, conexões profissionais e feedbacks sobre meus projetos.
+            Pode me chamar por e-mail ou LinkedIn.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:rianolivera1738.com@gmail.com" class="btn btn-primary">
+              Enviar e-mail
+            </a>
+            <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="rianolivera1738.com@gmail.com">
+              Copiar e-mail
+            </button>
+            <a href="https://www.linkedin.com/in/rian-oliveira-a45b132b5/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              LinkedIn ↗
+            </a>
+            <a href="https://github.com/rianolivera1738com-cmd" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub ↗
+            </a>
+          </div>
+
+          <p class="contact-email-label">
+            <code>rianolivera1738.com@gmail.com</code>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Rian Oliveira Dos Santos · Belo Horizonte, MG</p>
+      <p class="footer-note">Feito com HTML, CSS e JavaScript puro.</p>
+    </div>
+  </footer>
+
+  <!-- Modal de detalhes do projeto -->
+  <div class="modal-backdrop" id="project-modal" hidden aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Fechar detalhes">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <span class="project-badge project-badge--cyan" id="modal-badge"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+
+      <div id="modal-media-wrap" class="modal-media-wrap" hidden>
+        <img id="modal-image" src="" alt="" />
+      </div>
+
+      <h4 class="modal-subtitle">Principais pontos técnicos</h4>
+      <ul class="modal-list" id="modal-points"></ul>
+
+      <h4 class="modal-subtitle" id="modal-code-label">Exemplo / Como executar</h4>
+      <pre class="modal-code"><code id="modal-code"></code></pre>
+
+      <div class="modal-footer">
+        <div class="tag-list" id="modal-tags"></div>
+        <a id="modal-repo-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Abrir repositório no GitHub ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
